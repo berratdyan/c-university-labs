@@ -1,1 +1,1 @@
-# c-programming-exercises
+# c-university-labs
